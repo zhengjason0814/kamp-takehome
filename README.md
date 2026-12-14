@@ -82,3 +82,5 @@ Caveat: this is one stream, so it's a correlation, not proof. The dip could also
 | KO-10700 | Unit price `$6.00` | `$` removed |
 | KO-11300 | Timestamp `11/14/2026 08:47 PM`, no timezone | Read as ET (fits its neighbors at 8:47 PM) |
 | KO-11100 | Missing `qty` | Dropped (worst case, at most $6) |
+
+AI helped with filling in a lot of the info for this README.md! Concised to the best I could have.
